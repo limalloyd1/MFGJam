@@ -1,0 +1,8 @@
+Goal: Write an engine that isnt spaghetti and is easy to maintain and use
+
+Current issues: debugging is a bih + adding features takes too much reconnaissance to understand where to place new syntax
+
+Engine should use more classes to stay organized -> use build tools to make compiling easier
+1. Setup window header file 
+
+
